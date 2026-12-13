@@ -1,0 +1,14 @@
+cff-version: "1.2.0"
+message: "Si utiliza el código o los resultados de este repositorio, cítelo con estos datos."
+type: software
+title: "Preservación de estadísticas laborales por sexo tras imputar horas trabajadas: comparación de MICE-polr y missForest en la ENEMDU 2025"
+authors:
+  - given-names: "Gustavo Israel"
+    family-names: "Chaglla Salazar"
+    orcid: "https://orcid.org/0009-0003-2028-9964"
+    affiliation: "Escuela Superior Politécnica de Chimborazo, Facultad de Ciencias"
+version: "1.0.0"
+repository-code: "https://github.com/tavoics1-stack/enemdu-2025-imputation"
+license:
+  - MIT
+  - CC-BY-4.0

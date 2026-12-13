@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+*.rds
+*.RDS
+*.zip
+*.7z
+*.sav
+*.dmp
+*.log
+BDDenemdu_*
